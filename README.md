@@ -1,87 +1,167 @@
 <p align="center">
-  <img src="assets/brand/hero.jpg" alt="Carlos Jerico Dela Torre, PH100 Honoree. I build things that bring ideas to life. Exploring the intersection of technology, business, and people. Manila.">
+  <img src="assets/brand/hero.svg" alt="Dela Torre. PH100 Honoree, 2026. I build things that bring ideas to life: AI products, ventures, communities." width="100%">
 </p>
 
 <p align="center">
-  <a href="https://delatorre.axonenjin.com"><img src="assets/brand/link-portfolio.png" alt="Portfolio" height="48"></a>
-  <a href="https://calendar.app.google/ktWCBUK9DNJEAmxeA"><img src="assets/brand/link-call.png" alt="Book a call" height="48"></a>
-  <a href="https://www.linkedin.com/in/delatorrecj/"><img src="assets/brand/link-linkedin.png" alt="LinkedIn" height="48"></a>
-  <a href="https://medium.com/@delatorrecj"><img src="assets/brand/link-medium.png" alt="Medium" height="48"></a>
-  <a href="mailto:carlosjericodelatorre@gmail.com"><img src="assets/brand/link-email.png" alt="Email carlosjericodelatorre@gmail.com" height="48"></a>
+  <a href="https://delatorre.axonenjin.com/work/"><img src="assets/brand/btn-portfolio.svg" alt="See my work" width="32%"></a>
+  <a href="https://calendar.app.google/ktWCBUK9DNJEAmxeA"><img src="assets/brand/btn-call.svg" alt="Book a call" width="32%"></a>
+  <a href="https://www.linkedin.com/in/delatorrecj/"><img src="assets/brand/btn-linkedin.svg" alt="LinkedIn" width="32%"></a>
 </p>
 
-I'm Carlos Jerico Dela Torre, a computer engineering student at the Polytechnic University of the Philippines. I build things that bring ideas to life, and I do that work in public with other people.
+I'm **Carlos Jerico Dela Torre**, a founder and computer engineering student at the Polytechnic University of the Philippines. I co-founded and run [Axon Enjin](https://axonenjin.com), a software and automation studio, and [Seekers Guild](https://www.facebook.com/seekersguildcommunity), a community for student builders.
 
-[StellarPH](https://stellarph.io/programs/ph100/2026) named me a PH100 Honoree for 2026, one of 100 people under 30 in the Philippines. My name is on that list because of the people I build with, especially [Seekers Guild](https://www.facebook.com/seekersguildcommunity).
+[StellarPH](https://stellarph.io/programs/ph100/2026) named me a PH100 Honoree for 2026. My name is on that list because of the people I build with.
 
 <p align="center">
-  <img src="assets/brand/impact.jpg" alt="1,600 plus community members, 9 hackathon titles, and PH100 Honoree, StellarPH 2026.">
+  <img src="assets/brand/impact.svg" alt="1,600+ community members, 10 hackathon honors, PH100 honoree 2026." width="100%">
 </p>
 
-<p align="center">
-  <img src="assets/brand/ascii.jpg" alt="ASCII drawing of the Dela Torre monogram." width="300">
-</p>
+## What brings you here?
 
-## Now
+Open the one that fits.
 
-**Co-Founder and CEO, [Axon Enjin](https://www.facebook.com/axon.enjin)**<br>
-A software and automation studio. Custom platforms and internal tools for startups and multi-branch companies.
+<details>
+<summary><b>I have something to build</b></summary>
+<br>
 
-**Co-Founder and CEO, [Seekers Guild](https://www.facebook.com/seekersguildcommunity)**<br>
-The community I founded for builders who are still looking for a room. This is the work the PH100 recognition sits beside.
+Axon Enjin builds custom platforms, internal tools, and automations for startups and multi-branch companies.
 
-**Technology Executive Consultant**<br>
-[GDG on Campus PUP](https://www.facebook.com/gdg.pupmnl), [Microsoft Campus Club PUP](https://www.linkedin.com/company/microsoft-campus-club-pup), and Microsoft Student Community Philippines.
+Look through the [case studies](https://delatorre.axonenjin.com/work/), then [book a call](https://calendar.app.google/ktWCBUK9DNJEAmxeA) and tell me what is slowing you down.
 
-**AI Product and Strategy Manager, ED3N Ventures**<br>
-Part-time. Reference AI products, and workshops people leave able to ship.
+</details>
 
-## The map
+<details>
+<summary><b>I need a speaker, mentor, or adviser</b></summary>
+<br>
 
-Seekers Guild is the room, Axon Enjin is the studio, and the advisory seats keep the communities building.
+I give keynotes and technical workshops, and I advise three student tech communities: [GDG on Campus PUP](https://www.facebook.com/gdg.pupmnl), [Microsoft Campus Club PUP](https://www.linkedin.com/company/microsoft-campus-club-pup), and Microsoft Student Community Philippines.
 
-<p align="center">
-  <img src="assets/brand/map.jpg" alt="Community, Seekers Guild. Studio, Axon Enjin. Advisory, GDG and Microsoft. Systems along the base: MATRIX, Archon, Mate, Drowzi, and Stella." width="760">
-</p>
+Read [what people say about working with me](https://delatorre.axonenjin.com/#testimonials), then [email me](mailto:carlosjericodelatorre@gmail.com) the date and the audience.
+
+</details>
+
+<details>
+<summary><b>I'm a student looking for people to build with</b></summary>
+<br>
+
+That is why Seekers Guild exists. Members build projects together, join hackathons, and learn to lead. You do not need a portfolio to start.
+
+[Say hello on the Seekers Guild page](https://www.facebook.com/seekersguildcommunity).
+
+</details>
+
+<details>
+<summary><b>I just want to read the code</b></summary>
+<br>
+
+- [matrix](https://github.com/delatorrecj/matrix): urban impact simulator, Most Innovative AI at the ASEAN AI Hackathon 2026
+- [stellar](https://github.com/delatorrecj/stellar): onboarding escrow on Stellar and Soroban, Champion at Build on Stellar Bootcamp 2026
+
+</details>
 
 ## Selected systems
 
-Four systems from this year. The rest of the selected work is on the [portfolio](https://delatorre.axonenjin.com).
+Select a card to try the live product.
 
-<p>
-  <a href="https://matrix-atlan.vercel.app"><img src="assets/brand/project-matrix.png" alt="MATRIX. Most Innovative AI at the ASEAN AI Hackathon 2026. A city proposal becomes thousands of agent simulations, scored across human and environmental impact in under 90 seconds." width="420"></a>
-  <a href="https://archon.axonenjin.com"><img src="assets/brand/project-archon.png" alt="Archon. 1st place, Agentic Systems, at KPMG 2026. One agent crosses registrar, bursar, aid, and advising, then resolves a routine case only after a person confirms the write." width="420"></a>
-</p>
-<p>
-  <a href="https://mate.axonenjin.com"><img src="assets/brand/project-mate.png" alt="Mate. 1st place, Agentic Systems, at KPMG 2026. Deadlines are read from the scanned syllabus, placed on a real calendar, and never invented by the model." width="420"></a>
-  <a href="https://drowzi.axonenjin.com"><img src="assets/brand/project-drowzi.png" alt="Drowzi. 1st place at Cursor Manila 2026. The alarm stays locked until the habit is real: counted reps, a barcode away from the bed, or a passage read aloud." width="420"></a>
+<p align="center">
+  <a href="https://matrix-atlan.vercel.app"><img src="assets/brand/card-matrix.svg" alt="MATRIX. Most Innovative AI, ASEAN AI Hackathon. Tests a city project before anyone pours concrete." width="49%"></a>
+  <a href="https://archon.axonenjin.com"><img src="assets/brand/card-archon.svg" alt="Archon. 1st place, KPMG. One agent closes the case across four school offices." width="49%"></a>
+  <a href="https://mate.axonenjin.com"><img src="assets/brand/card-mate.svg" alt="Mate. 1st place, KPMG. Reads the syllabus and never makes up a deadline." width="49%"></a>
+  <a href="https://drowzi.axonenjin.com"><img src="assets/brand/card-drowzi.svg" alt="Drowzi. 1st place, Cursor Manila. An alarm that stays on until you are really up." width="49%"></a>
 </p>
 
-Public code: [MATRIX](https://github.com/delatorrecj/matrix) and [Stella](https://github.com/delatorrecj/stellar)
+### How would you solve it?
+
+Think of your answer first, then open the one we built.
+
+<details>
+<summary><b>A city is about to approve a major road. How do you find out what it will do to people before it exists?</b></summary>
+<br>
+
+**MATRIX** turns a plain-language proposal into thousands of simulated people and vehicles, then scores the impact in under 90 seconds.
+
+```mermaid
+flowchart LR
+  A[Proposal in plain language] --> B[Thousands of simulated agents]
+  B --> C[Bias auditor reweights personas]
+  C --> D[Behavioral]
+  C --> E[Social]
+  C --> F[Economic]
+  C --> G[Ecological]
+  C --> H[Societal]
+```
+
+Every number traces back to a named dataset, an explicit equation, and a confidence tier. [Read the case study](https://delatorre.axonenjin.com/work/matrix/).
+
+</details>
+
+<details>
+<summary><b>A student's question bounces between four offices. How do you answer it once?</b></summary>
+<br>
+
+**Archon** checks all four systems in one pass. It can read freely, but it cannot change a record until a person confirms.
+
+```mermaid
+flowchart LR
+  Q[Student question] --> A((Archon))
+  A <--> R[Registrar]
+  A <--> B[Bursar]
+  A <--> F[Financial aid]
+  A <--> V[Advising]
+  A --> P{Changes a record?}
+  P -- No --> D[Answer]
+  P -- Yes --> H[Person confirms] --> D
+```
+
+[Read the case study](https://delatorre.axonenjin.com/work/archon/).
+
+</details>
+
+<details>
+<summary><b>AI planners invent deadlines. How do you build one a student can trust?</b></summary>
+<br>
+
+**Mate** reads the scanned syllabus, gives each date a confidence score, and saves nothing until the student approves it. It also points out the weeks where major requirements collide. [Read the case study](https://delatorre.axonenjin.com/work/mate/).
+
+</details>
+
+<details>
+<summary><b>People switch off alarms in their sleep. How do you make one they can't?</b></summary>
+<br>
+
+**Drowzi** stays on until you prove you are up: counted reps, a barcode away from the bed, or a passage read aloud. It works with no network. [Read the case study](https://delatorre.axonenjin.com/work/drowzi/).
+
+</details>
 
 ## Recognition
 
-Nine hackathon titles. The latest is 2nd runner-up at [Camp Run 2026](https://www.linkedin.com/posts/keanuagustin31_hermesagent-agenticai-hackathon-activity-7517910200134074368-rICh), with Axon Enjin.
+| Result | Event |
+| :-- | :-- |
+| Honoree | [StellarPH PH100 2026](https://stellarph.io/programs/ph100/2026) |
+| Most Innovative AI | [ASEAN AI Hackathon 2026](https://www.linkedin.com/posts/delatorrecj_aseanaihackathon-matrix-mostinnovativeai-ugcPost-7497339759036407809-pU6v/) |
+| 1st place, Agentic Systems | [KPMG Academic Innovation Challenge 2026](https://www.linkedin.com/posts/delatorrecj_another-milestone-for-axon-enjin-and-the-ugcPost-7479125970096910336-45B1/) |
+| 1st place | [Cursor Manila Hack Sprint 2026](https://www.linkedin.com/feed/update/urn:li:activity:7463969640247910400/) |
+| Champion | [Build on Stellar Bootcamp 2026](https://www.linkedin.com/posts/delatorrecj_stellar-soroban-web3ph-activity-7454951396904292352-v7Y2) |
+| Champion | [BPI DataWave 2025](https://www.linkedin.com/posts/delatorrecj_bpidatawave2025-bemorewithbpi-innovation-activity-7398251211604422656-qzZy) |
+
+<details>
+<summary><b>More honors</b></summary>
+<br>
+
+| Result | Event |
+| :-- | :-- |
+| Winner, Lhevin's Challenge | [Gemini Arena 2026](https://www.facebook.com/share/p/1AYhs6HfgS/) |
+| 2nd runner-up | [Camp Run: Build Overnight with Hermes Agent 2026](https://www.linkedin.com/posts/keanuagustin31_hermesagent-agenticai-hackathon-activity-7517910200134074368-rICh) |
+| 2nd runner-up | [Build on Stellar Philippines Hackathon 2026](https://www.linkedin.com/posts/delatorrecj_buildonstellar-stellar-soroban-ugcPost-7466898449066655744-Mb6J/) |
+| Finalist | CEISSAFP Ideathon 2026 |
+| Finalist | Meralco IDOL Hackathon 2025 |
+
+</details>
+
+---
 
 <p align="center">
-  <img src="assets/brand/year.jpg" alt="The year, from BPI in November 2025 through Stella, Cursor, Stellar, KPMG, ASEAN, PH100, and Camp Run." width="760">
-</p>
-
-- [PH100 Honoree](https://stellarph.io/programs/ph100/2026), StellarPH 2026
-- [Most Innovative AI](https://www.linkedin.com/posts/delatorrecj_aseanaihackathon-matrix-mostinnovativeai-ugcPost-7497339759036407809-pU6v/), ASEAN AI Hackathon 2026
-- [1st place, Agentic Systems](https://www.linkedin.com/posts/delatorrecj_another-milestone-for-axon-enjin-and-the-ugcPost-7479125970096910336-45B1/), KPMG 2026
-- [1st place](https://www.linkedin.com/feed/update/urn:li:activity:7463969640247910400/), Cursor Manila 2026
-- [Champion](https://www.linkedin.com/posts/delatorrecj_stellar-soroban-web3ph-activity-7454951396904292352-v7Y2), Build on Stellar Bootcamp 2026
-- [Champion](https://www.linkedin.com/posts/delatorrecj_bpidatawave2025-bemorewithbpi-innovation-activity-7398251211604422656-qzZy), BPI DataWave 2025
-
-<p align="center">
-  <img src="assets/brand/cta.jpg" alt="Open for Speakership, Venture Collaboration and Strategic Partnerships.">
-</p>
-
-<p align="center">
-  <a href="https://delatorre.axonenjin.com"><img src="assets/brand/link-portfolio.png" alt="Portfolio" height="48"></a>
-  <a href="https://calendar.app.google/ktWCBUK9DNJEAmxeA"><img src="assets/brand/link-call.png" alt="Book a call" height="48"></a>
-  <a href="https://www.linkedin.com/in/delatorrecj/"><img src="assets/brand/link-linkedin.png" alt="LinkedIn" height="48"></a>
-  <a href="https://medium.com/@delatorrecj"><img src="assets/brand/link-medium.png" alt="Medium" height="48"></a>
-  <a href="mailto:carlosjericodelatorre@gmail.com"><img src="assets/brand/link-email.png" alt="Email carlosjericodelatorre@gmail.com" height="48"></a>
+  <a href="https://delatorre.axonenjin.com">Portfolio</a> ·
+  <a href="https://medium.com/@delatorrecj">Medium</a> ·
+  <a href="mailto:carlosjericodelatorre@gmail.com">carlosjericodelatorre@gmail.com</a>
 </p>
