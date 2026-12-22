@@ -81,14 +81,10 @@ Think of your answer first, then open the one we built.
 **MATRIX** turns a plain-language proposal into thousands of simulated people and vehicles, then scores the impact in under 90 seconds.
 
 ```mermaid
-flowchart LR
+flowchart TD
   A[Proposal in plain language] --> B[Thousands of simulated agents]
   B --> C[Bias auditor reweights personas]
-  C --> D[Behavioral]
-  C --> E[Social]
-  C --> F[Economic]
-  C --> G[Ecological]
-  C --> H[Societal]
+  C --> D["Scores: behavioral, social, economic, ecological, societal"]
 ```
 
 Every number traces back to a named dataset, an explicit equation, and a confidence tier. [Read the case study](https://delatorre.axonenjin.com/work/matrix/).
@@ -102,15 +98,12 @@ Every number traces back to a named dataset, an explicit equation, and a confide
 **Archon** checks all four systems in one pass. It can read freely, but it cannot change a record until a person confirms.
 
 ```mermaid
-flowchart LR
-  Q[Student question] --> A((Archon))
-  A <--> R[Registrar]
-  A <--> B[Bursar]
-  A <--> F[Financial aid]
-  A <--> V[Advising]
+flowchart TD
+  Q[Student question] --> A[Archon reads all four systems]
   A --> P{Changes a record?}
+  P -- Yes --> H[A person confirms]
   P -- No --> D[Answer]
-  P -- Yes --> H[Person confirms] --> D
+  H --> D
 ```
 
 [Read the case study](https://delatorre.axonenjin.com/work/archon/).
