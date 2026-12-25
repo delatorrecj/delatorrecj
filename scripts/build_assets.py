@@ -92,7 +92,7 @@ def hero():
         f'<g class="silk">{folds}</g>'
         f'<g class="mark" transform="translate(96 136) scale(.44)">{monogram()}</g>'
         + text(206, 414, "DELA TORRE", 46, PEARL, "serif", 500, 2, "middle")
-        + text(410, 136, "PH100 HONOREE, 2026", 25, SAND, weight=700, track=4)
+        + text(410, 136, "STELLARPH PH100, 2026", 25, SAND, weight=700, track=4)
         + text(410, 226, "I build things that", 78, PEARL, "serif", 600, -1)
         + text(410, 308, "bring ideas to life", 78, SAND, "serif", 600, -1)
         + f'<rect class="rule" x="412" y="346" width="150" height="4" fill="{COPPER}"/>'
@@ -111,7 +111,7 @@ def hero():
 
 
 def impact():
-    items = [("1,600+", "community members"), ("10", "hackathon honors"), ("PH100", "honoree, 2026")]
+    items = [("6", "hackathon titles"), ("1,600+", "GDG PUP community"), ("PH100", "StellarPH 2026")]
     body = ""
     for i, (figure, label) in enumerate(items):
         cx = 200 + i * 400
@@ -119,7 +119,7 @@ def impact():
         body += text(cx, 164, label, 29, SAND, weight=600, anchor="middle")
         if i:
             body += f'<rect x="{i*400-1}" y="48" width="2" height="118" fill="{SAND}" opacity=".35"/>'
-    svg("impact.svg", 1200, 214, "1,600+ community members, 10 hackathon honors, PH100 honoree 2026", body)
+    svg("impact.svg", 1200, 214, "6 hackathon titles, 1,600+ GDG PUP community, StellarPH PH100 2026", body)
 
 
 def button(name, label, primary=False):
