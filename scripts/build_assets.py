@@ -111,7 +111,7 @@ def hero():
 
 
 def impact():
-    items = [("6", "hackathon titles"), ("1,600+", "GDG PUP community"), ("PH100", "StellarPH 2026")]
+    items = [("10", "hackathon titles"), ("1,600+", "GDG PUP community"), ("PH100", "StellarPH 2026")]
     body = ""
     for i, (figure, label) in enumerate(items):
         cx = 200 + i * 400
@@ -119,7 +119,7 @@ def impact():
         body += text(cx, 164, label, 29, SAND, weight=600, anchor="middle")
         if i:
             body += f'<rect x="{i*400-1}" y="48" width="2" height="118" fill="{SAND}" opacity=".35"/>'
-    svg("impact.svg", 1200, 214, "6 hackathon titles, 1,600+ GDG PUP community, StellarPH PH100 2026", body)
+    svg("impact.svg", 1200, 214, "10 hackathon titles, 1,600+ GDG PUP community, StellarPH PH100 2026", body)
 
 
 def button(name, label, primary=False):

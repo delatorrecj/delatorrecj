@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <img src="assets/brand/hero.svg" alt="Dela Torre. StellarPH PH100, 2026. I build things that bring ideas to life: AI products, ventures, communities." width="100%">
 </p>
 
@@ -15,7 +15,7 @@ Selected for [StellarPH PH100 2026](https://stellarph.io/programs/ph100/2026) �
 [Portfolio](https://delatorre.axonenjin.com/) · [Shipped work](https://delatorre.axonenjin.com/work/) · [Book a call](https://calendar.app.google/ktWCBUK9DNJEAmxeA) · [LinkedIn](https://www.linkedin.com/in/delatorrecj/)
 
 <p align="center">
-  <img src="assets/brand/impact.svg" alt="6 hackathon titles, 1,600+ GDG PUP community, StellarPH PH100 2026." width="100%">
+  <img src="assets/brand/impact.svg" alt="10 hackathon titles, 1,600+ GDG PUP community, StellarPH PH100 2026." width="100%">
 </p>
 
 ## Selected engineering & source
@@ -138,7 +138,7 @@ flowchart TD
 | PH100 2026 | [StellarPH PH100](https://stellarph.io/programs/ph100/2026) |
 
 <details>
-<summary><b>More competition results</b></summary>
+<summary><b>More hackathon titles</b></summary>
 <br>
 
 | Placement | Event |
